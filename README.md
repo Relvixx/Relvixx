@@ -1,458 +1,70 @@
-<!-- ═══════════════════════════════════════════════════════════ -->
-<!--                    HEADER & IDENTITY                      -->
-<!-- ═══════════════════════════════════════════════════════════ -->
+<p align="center">
+  <img src="assets/portfolio/hero.jpg" width="100%" alt="Rahul Chaudhari · Robotics Software &amp; Computer Vision · B.Tech Automation &amp; Robotics. Conceptual biped robotics blueprint.">
+</p>
 
-<div align="center">
+I'm Rahul, a B.Tech Automation &amp; Robotics student at MET Bhujbal Knowledge City, Nashik. I build and document robotics software across perception, communication and embedded control, with a long-term focus on embodied AI.
 
-<img src="robotics-banner.svg" height="300" width="700" alt="Robotics Banner">
+**Current focus:** ROS 2 Jazzy · computer vision · Gazebo simulation learning · perception-to-control integration
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Orbitron&weight=900&size=24&duration=2800&pause=900&color=00FFFF&center=true&vCenter=true&multiline=false&repeat=true&width=780&height=50&lines=Robotics+%26+Automation+Student;Building+with+Arduino+%7C+OpenCV+%7C+MediaPipe;Learning+Embedded+Systems+%26+Computer+Vision;Exploring+ROS2+%26+Intelligent+Robotics)](https://git.io/typing-svg)
-
-<br/>
-
-<img src="https://komarev.com/ghpvc/?username=Relvixx&style=for-the-badge&color=0e75b6&label=PROFILE+VIEWS" alt="Profile Views"/>
-&nbsp;
-<img src="https://img.shields.io/github/followers/Relvixx?style=for-the-badge&logo=github&color=2196F3&label=FOLLOWERS" alt="Followers"/>
-
-<br/><br/>
-
-<a href="https://www.linkedin.com/in/rahul-chaudhari-06ba06373/" target="_blank">
-<img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-&nbsp;
-<a href="mailto:Relvixx89@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-&nbsp;
-<a href="https://discord.com/users/1492487939698069524">
-<img src="https://img.shields.io/badge/Discord-%235865F2.svg?style=for-the-badge&logo=discord&logoColor=white"/></a>
-
-</div>
+[LinkedIn](https://www.linkedin.com/in/rahul-chaudhari-06ba06373/) &nbsp;·&nbsp; [Email](mailto:Relvixx89@gmail.com)
 
 ---
 
-<!-- ═══════════════════════════════════════════════════════════ -->
-<!--                       ABOUT ME                            -->
-<!-- ═══════════════════════════════════════════════════════════ -->
+## Selected robotics projects
 
-<img align="right" alt="Robotics GIF" width="310" src="https://media.giphy.com/media/3o7TKSjRrfIPjeiVyM/giphy.gif"/>
+### OTTO — Vision Gesture Control
 
-## 🤖 `$ cat about_me.yaml`
+<img align="right" src="assets/portfolio/otto-prototype.jpg" width="36%" alt="Actual OTTO biped robot photographed during earlier prototype development.">
 
-```yaml
-───────────────────────────────────────────────
-  name        : "Rahul Choudhary"
-  role        : "Robotics & Automation Student"
-  university  : "MET Bhujbal Knowledge City — IOT"
-  year        : "2nd Year (2025–2029)"
-  location    : "India 🇮🇳"
-───────────────────────────────────────────────
-  currently   :
-    - 🔭 Building → Hand gesture-controlled robot
-    - 🌱 Learning → OpenCV, MediaPipe, ROS2 basics
-    - 💬 Ask me  → Arduino projects, OpenCV, Python
-    - ⚡ Fun fact → I debug hardware with a multimeter
-                    and bugs in code with caffeine ☕
-───────────────────────────────────────────────
-  interests   :
-    - "Computer Vision & Perception"
-    - "Embedded Systems & Arduino"
-    - "Robotics & Automation"
-    - "Project-Based Learning"
-───────────────────────────────────────────────
-  available   : "Internships | Collabs | Learning Groups"
-  open_source : true
-───────────────────────────────────────────────
-```
+A gesture-driven biped robot prototype that connects camera perception to an ESP32 motion interface. MediaPipe detects hand landmarks; a temporal gesture gate and acknowledged serial protocol coordinate commands.
 
-<br clear="right"/>
+**Stack:** Python · OpenCV · MediaPipe · ESP32 · C++
+
+**Evidence:** 24 Python host tests and 5 C++ firmware-mock scenarios passed. Packaged firmware build and powered hardware retest are pending.
+
+[View project →](https://github.com/Relvixx/OTTO-Vision-Gesture-Control) · [Demonstrations](https://github.com/Relvixx/OTTO-Vision-Gesture-Control#demonstrations)
+
+<br clear="right">
 
 ---
 
-<!-- ═══════════════════════════════════════════════════════════ -->
-<!--                    CURRENT FOCUS                          -->
-<!-- ═══════════════════════════════════════════════════════════ -->
+### Autonomous Vision-Based Target Tracking
 
-## 🟢 Right Now
+<img align="right" src="assets/portfolio/target-tracking-evidence.jpg" width="36%" alt="Recorded M2 OpenCV output showing the detected green target, bounding box and centroid on a controlled AI-generated image fixture.">
 
-```javascript
-const now = {
-  building  : "🤖 Hand Gesture Robot (MediaPipe + Arduino)",
-  learning  : "📚 OpenCV, ROS2 fundamentals, sensor integration",
-  exploring : "🔬 Motion detection, object tracking, embedded C",
-  seeking   : "🔭 Internships & hands-on project collaborations",
-  updated   : "May 2026"
-}
-```
+A staged robotics software project combining a ROS 2 communication prototype and a standalone OpenCV target detector. The perception experiment uses HSV segmentation, contour filtering and centroid estimation.
+
+**Stack:** ROS 2 Jazzy · Python · OpenCV · custom ROS interfaces
+
+**Evidence:** Two ROS 2 packages built successfully; 4/4 controlled-image detector checks passed. Live integration and closed-loop simulation remain future milestones.
+
+[View project →](https://github.com/Relvixx/Autonomous-Vision-Based-Target-Tracking-Robot) · [Perception experiment](https://github.com/Relvixx/Autonomous-Vision-Based-Target-Tracking-Robot#m2-perception-pipeline)
+
+<br clear="right">
 
 ---
 
-<!-- ═══════════════════════════════════════════════════════════ -->
-<!--                    GITHUB STATS                           -->
-<!-- ═══════════════════════════════════════════════════════════ -->
+## Engineering foundations
 
-## 📊 GitHub Analytics
+| Area | Work |
+| :--- | :--- |
+| Robotics middleware | [ROS 2 Learning Lab](https://github.com/Relvixx/ROS2-Learning) — nodes, topics, services, custom actions and parameters; 213 engineering notes. |
+| Visual perception | [Computer Vision Learning Lab](https://github.com/Relvixx/Learning_OpenCV) — image processing, HSV segmentation and landmark tracking. |
+| Event-driven vision | [Motion Detector](https://github.com/Relvixx/Motion_Detector_Security_Camera) — background subtraction, motion-event state logic and structured logs. |
+| Embedded systems | [Arduino Vault](https://github.com/Relvixx/Arduino-Vault) — 76 notes and 12 progressive project exercises. |
 
-<div align="center">
+## Tools & direction
 
-[![Relvixx's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Relvixx&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&border_radius=14&hide_border=false&bg_color=0D1117&title_color=00FFFF&icon_color=00FFFF&text_color=FFFFFF&border_color=00FFFF&ring_color=00FFFF)](https://github.com/Relvixx)
-[![Relvixx's Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Relvixx&layout=compact&langs_count=8&theme=tokyonight&hide_border=false&bg_color=0D1117&title_color=00FFFF&text_color=FFFFFF&border_color=00FFFF&border_radius=14&card_width=400)](https://github.com/Relvixx)
+**Robotics:** ROS 2, Gazebo (learning), Arduino, ESP32  
+**Perception & programming:** Python, OpenCV, MediaPipe, C++, NumPy  
+**Engineering workflow:** Linux, Git, automated tests, reproducible project documentation
 
-<br/>
+[Robotics AI learning path](https://github.com/Relvixx/Robotics-AI-Path-2026) — my progression toward autonomous systems and embodied intelligence.
 
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Relvixx&theme=tokyonight&hide_border=false&background=0D1117&stroke=00FFFF&ring=00FFFF&fire=FF6B6B&currStreakLabel=00FFFF&sideLabels=FFFFFF&border_radius=14&dates=AAAAAA)](https://git.io/streak-stats)
-
-</div>
-
----
-
-<!-- ═══════════════════════════════════════════════════════════ -->
-<!--                  CONTRIBUTION GRAPH                       -->
-<!-- ═══════════════════════════════════════════════════════════ -->
-
-## 📈 Contribution Activity
-
-<div align="center">
-
-[![Rahul Choudhary's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Relvixx&bg_color=0D1117&color=00FFFF&line=00FFFF&point=FFFFFF&area=true&area_color=00FFFF&hide_border=false&border_color=00FFFF&radius=12&theme=tokyo-night)](https://github.com/ashutosh00710/github-readme-activity-graph)
-
-</div>
+I also build engineering-oriented web interfaces when useful, including [Eco-Ops Command Center](https://github.com/Relvixx/Eco-Ops-Command-Center) (React, TypeScript).
 
 ---
 
-## Recent GitHub Activity
+Open to robotics software, computer vision and research internship opportunities.
 
-<!--START_SECTION:activity-->
-1. 🎉 Merged PR [#1](https://github.com/Relvixx/OTTO-Vision-Gesture-Control/pull/1) in [Relvixx/OTTO-Vision-Gesture-Control](https://github.com/Relvixx/OTTO-Vision-Gesture-Control)
-2. 💪 Opened PR [#1](https://github.com/Relvixx/OTTO-Vision-Gesture-Control/pull/1) in [Relvixx/OTTO-Vision-Gesture-Control](https://github.com/Relvixx/OTTO-Vision-Gesture-Control)
-<!--END_SECTION:activity-->
-
----
-
-<!-- ═══════════════════════════════════════════════════════════ -->
-<!--                    TECH STACK                             -->
-<!-- ═══════════════════════════════════════════════════════════ -->
-
-## 🛠️ Tech Stack
-
-> Tools and technologies I actively use in my projects.
-
-<div align="center">
-
-<details open>
-<summary><b>🤖 Robotics & Hardware</b></summary>
-<br/>
-
-![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-27338e?style=for-the-badge&logo=OpenCV&logoColor=white)
-![MediaPipe](https://img.shields.io/badge/MediaPipe-0097A7?style=for-the-badge&logo=google&logoColor=white)
-
-</details>
-
-<details open>
-<summary><b>💻 Programming Languages</b></summary>
-<br/>
-
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-
-</details>
-
-<details open>
-<summary><b>🧠 AI & Computer Vision</b></summary>
-<br/>
-
-![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white)
-![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black)
-
-</details>
-
-<details open>
-<summary><b>⚙️ Tools & Platforms</b></summary>
-<br/>
-
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-
-</details>
-
-</div>
-
-<div align="center">
-
-**Currently exploring:** ROS2 · Raspberry Pi · Embedded C · Supabase · TensorFlow basics
-
-</div>
-
----
-
-<!-- ═══════════════════════════════════════════════════════════ -->
-<!--                    CURRENT FOCUS AREAS                    -->
-<!-- ═══════════════════════════════════════════════════════════ -->
-
-## 🎯 Current Focus Areas
-
-```
-  Arduino Robotics        ████████████████░░░░   Actively building projects
-  OpenCV & Vision         ███████████████░░░░░   90-day learning challenge in progress
-  MediaPipe Tracking      ██████████████░░░░░░   Used in gesture robot project
-  Python                  ████████████████░░░░   Primary language for all projects
-  Embedded Systems        ██████████░░░░░░░░░░   Learning fundamentals
-  ROS2                    ████░░░░░░░░░░░░░░░░   Just getting started
-```
-
----
-
-<!-- ═══════════════════════════════════════════════════════════ -->
-<!--                  FEATURED PROJECTS                        -->
-<!-- ═══════════════════════════════════════════════════════════ -->
-
-## 🚀 Featured Projects
-
-> These are real projects in my repos — click to explore the code.
-
-<div align="center">
-
-<a href="https://github.com/Relvixx/Hand_Gesture_Robot">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Relvixx&repo=Hand_Gesture_Robot&theme=tokyonight&bg_color=0D1117&title_color=00FFFF&icon_color=00FFFF&text_color=FFFFFF&border_color=00FFFF&border_radius=12" />
-</a>
-<a href="https://github.com/Relvixx/Learning_OpenCV">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Relvixx&repo=Learning_OpenCV&theme=tokyonight&bg_color=0D1117&title_color=00FFFF&icon_color=00FFFF&text_color=FFFFFF&border_color=00FFFF&border_radius=12" />
-</a>
-<a href="https://github.com/Relvixx/Motion_Detector_Security_Camera">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Relvixx&repo=Motion_Detector_Security_Camera&theme=tokyonight&bg_color=0D1117&title_color=00FFFF&icon_color=00FFFF&text_color=FFFFFF&border_color=00FFFF&border_radius=12" />
-</a>
-<a href="https://github.com/Relvixx/Arduino_uno_projects">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Relvixx&repo=Arduino_uno_projects&theme=tokyonight&bg_color=0D1117&title_color=00FFFF&icon_color=00FFFF&text_color=FFFFFF&border_color=00FFFF&border_radius=12" />
-</a>
-<a href="https://github.com/Relvixx/INNOVATEX">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Relvixx&repo=INNOVATEX&theme=tokyonight&bg_color=0D1117&title_color=00FFFF&icon_color=00FFFF&text_color=FFFFFF&border_color=00FFFF&border_radius=12" />
-</a>
-
-</div>
-
----
-
-<!-- ═══════════════════════════════════════════════════════════ -->
-<!--                   LEARNING ROADMAP                        -->
-<!-- ═══════════════════════════════════════════════════════════ -->
-
-## 🗺️ Learning Roadmap
-
-```
-  CURRENT SEMESTER GOALS
-  ════════════════════════════════════════════════════
-
-  [✅] OpenCV fundamentals — image processing & filters
-  [✅] MediaPipe hand tracking — gesture recognition
-  [✅] Arduino sensor integration — IR, ultrasonic, servo
-  [✅] Motion detection with OpenCV
-  [🔄] 90-day OpenCV learning challenge
-  [🔄] Hand gesture → robot control pipeline
-  [📋] ROS2 Humble — basic navigation concepts
-  [📋] Raspberry Pi integration with camera module
-  [📋] Object detection with YOLO (getting started)
-  [📋] Supabase backend for IoT data logging
-
-  LEGEND:  ✅ Done  |  🔄 In Progress  |  📋 Planned
-```
-
----
-
-<!-- ═══════════════════════════════════════════════════════════ -->
-<!--                    TROPHIES                               -->
-<!-- ═══════════════════════════════════════════════════════════ -->
-
-## 🏆 GitHub Trophies
-
-<div align="center">
-
-[![trophy](https://github-profile-trophy.vercel.app/?username=Relvixx&theme=tokyonight&row=1&column=6&margin-h=12&margin-w=12&no-bg=true&no-frame=false)](https://github.com/ryo-ma/github-profile-trophy)
-
-</div>
-
----
-
-<!-- ═══════════════════════════════════════════════════════════ -->
-<!--                WAKATIME (auto-updated)                    -->
-<!-- ═══════════════════════════════════════════════════════════ -->
-
-## ⏱️ Coding Activity
-
-<div align="center">
-
-<!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-90%20hrs%2037%20mins-blue?style=flat)
-
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-94%20hrs%2042%20mins-blue?style=flat)
-
-![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
-
-**🐱 My GitHub Data** 
-
-> 📦 285.6 kB Used in GitHub's Storage 
- > 
-> 🏆 338 Contributions in the Year 2026
- > 
-> 🚫 Not Opted to Hire
- > 
-> 📜 21 Public Repositories 
- > 
-> 🔑 8 Private Repositories 
- > 
-📊 **This Week I Spent My Time On** 
-
-```text
-💬 Programming Languages: 
-TypeScript               35 mins             ███████████░░░░░░░░░░░░░░   44.71 % 
-Markdown                 21 mins             ███████░░░░░░░░░░░░░░░░░░   27.40 % 
-Other                    18 mins             ██████░░░░░░░░░░░░░░░░░░░   23.20 % 
-CSS                      1 min               █░░░░░░░░░░░░░░░░░░░░░░░░   02.30 % 
-Git Config               0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.10 % 
-
-🔥 Editors: 
-Antigravity IDE          1 hr 19 mins        █████████████████████████   100.00 % 
-```
-
-🤖 **AI Coding This Week** 
-
-```text
-⏱ AI Coding Time: 1 hr 19 mins (100.0%)
-
-✍️ 973 lines written by AI, 0 lines written by hand (100.0% AI-written)
-
-🔤 846,910 Input Tokens, 100,069 Output Tokens
-
-💵 $2.89 Estimated AI Cost This Week
-
-🧠 2 AI Sessions, 7 AI Prompts
-
-Gemini                   976 lines           █████████████████████████   100.00 % 
-
-🔎 AI Coding Insights:
-🤖 AI-Driven — 100.0% of written lines came from AI
-📝 Concise Prompter — average 206 characters per prompt
-🔁 Iterative Prompter — average 4 prompts per session
-🚀 High AI Trust — 0.0% of changed lines were hand-edited
-```
-
-**I Mostly Code in TypeScript** 
-
-```text
-TypeScript               15 repos            ███████████░░░░░░░░░░░░░░   44.12 % 
-Python                   8 repos             ██████░░░░░░░░░░░░░░░░░░░   23.53 % 
-JavaScript               5 repos             ████░░░░░░░░░░░░░░░░░░░░░   14.71 % 
-CSS                      1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   02.94 % 
-Makefile                 1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   02.94 % 
-```
-
-
-
-**Timeline**
-
-![Lines of Code chart](https://raw.githubusercontent.com/Relvixx/Relvixx/main/assets/bar_graph.png)
-
-
- Last Updated on 31/10/2026 21:46:50 UTC
-<!--END_SECTION:waka-->
-
-</div>
-
----
-
-<!-- ═══════════════════════════════════════════════════════════ -->
-<!--                 SNAKE CONTRIBUTION                        -->
-<!-- ═══════════════════════════════════════════════════════════ -->
-
-## 🐍 Contribution Snake
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Relvixx/Relvixx/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Relvixx/Relvixx/output/github-snake.svg" />
-  <img alt="github-snake" src="https://raw.githubusercontent.com/Relvixx/Relvixx/output/github-snake.svg" />
-</picture>
-
-</div>
-
----
-
-<!-- ═══════════════════════════════════════════════════════════ -->
-<!--                 ABOUT & INTERESTS                         -->
-<!-- ═══════════════════════════════════════════════════════════ -->
-
-## 🔩 A Bit More About Me
-
-<details>
-<summary><b>📚 Books on My Reading List</b></summary>
-<br/>
-
-- 📖 *Programming Robots with ROS* — Quigley, Gerkey & Smart
-- 📖 *Modern Robotics: Mechanics, Planning & Control* — Lynch & Park
-- 📖 *Learning OpenCV 4* — Kaehler & Bradski
-- 📖 *The Innovators* — Walter Isaacson
-
-</details>
-
-<details>
-<summary><b>⚡ Fun Facts</b></summary>
-<br/>
-
-- 🤖 Built my first line-following robot using an Arduino and IR sensors
-- ☕ My code compiles faster after coffee — scientifically unproven but personally confirmed
-- 🌙 Some of my best engineering breakthroughs happen at 2 AM
-- 🌍 Dream: Build robots that solve real-world problems
-
-</details>
-
----
-
-<!-- ═══════════════════════════════════════════════════════════ -->
-<!--                   CONNECT                                 -->
-<!-- ═══════════════════════════════════════════════════════════ -->
-
-## 🌐 Let's Connect
-
-<div align="center">
-
-<a href="https://www.linkedin.com/in/rahul-chaudhari-06ba06373/" target="_blank">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-&nbsp;
-<a href="mailto:Relvixx89@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-
-<br/><br/>
-
-```
-╔══════════════════════════════════════════════════════════╗
-║   📬  Open to: Internships  |  Project Collaborations    ║
-║   🤝  Available for: Open Source & Learning Groups       ║
-║   🌍  Location: India  |  Remote-friendly 🌐             ║
-╚══════════════════════════════════════════════════════════╝
-```
-
-</div>
-
----
-
-<!-- ═══════════════════════════════════════════════════════════ -->
-<!--                     FOOTER                                -->
-<!-- ═══════════════════════════════════════════════════════════ -->
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,19,24,30&height=120&section=footer&text=Thanks+for+visiting!+🤖&fontSize=20&fontColor=ffffff&animation=twinkling&fontAlignY=65" width="100%"/>
-
-</div>
-
-<div align="center">
-
-![Last Updated](https://img.shields.io/badge/Last%20Updated-May%202026-00FFFF?style=for-the-badge&logo=github&logoColor=white)
-![Made with ❤️](https://img.shields.io/badge/Made%20with-❤️%20%26%20☕-FF6B6B?style=for-the-badge)
-
-</div>
+<sub>Project visuals show an earlier OTTO prototype and a controlled target-detection experiment. The header is a conceptual illustration.</sub>
