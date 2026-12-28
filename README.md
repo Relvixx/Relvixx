@@ -121,8 +121,8 @@ const now = {
 ## Recent GitHub Activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#1](https://github.com/Relvixx/Autonomous-Vision-Based-Target-Tracking-Robot/pull/1) in [Relvixx/Autonomous-Vision-Based-Target-Tracking-Robot](https://github.com/Relvixx/Autonomous-Vision-Based-Target-Tracking-Robot)
-2. 💪 Opened PR [#1](https://github.com/Tnmy4069/ecell2025-recuritement-system/pull/1) in [Tnmy4069/ecell2025-recuritement-system](https://github.com/Tnmy4069/ecell2025-recuritement-system)
+1. 🎉 Merged PR [#1](https://github.com/Relvixx/OTTO-Vision-Gesture-Control/pull/1) in [Relvixx/OTTO-Vision-Gesture-Control](https://github.com/Relvixx/OTTO-Vision-Gesture-Control)
+2. 💪 Opened PR [#1](https://github.com/Relvixx/OTTO-Vision-Gesture-Control/pull/1) in [Relvixx/OTTO-Vision-Gesture-Control](https://github.com/Relvixx/OTTO-Vision-Gesture-Control)
 <!--END_SECTION:activity-->
 
 ---
