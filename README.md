@@ -1,70 +1,68 @@
-<p align="center">
-  <img src="assets/portfolio/hero.jpg" width="100%" alt="Rahul Chaudhari · Robotics Software &amp; Computer Vision · B.Tech Automation &amp; Robotics. Conceptual biped robotics blueprint.">
-</p>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/redline-v3/hero-light.gif">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/redline-v3/hero.gif">
+  <img alt="Rahul Chaudhari — Robotics Software and Computer Vision; animated ASCII identity terminal" src="assets/redline-v3/hero.gif">
+</picture>
 
-I'm Rahul, a B.Tech Automation &amp; Robotics student at MET Bhujbal Knowledge City, Nashik. I build and document robotics software across perception, communication and embedded control, with a long-term focus on embodied AI.
+I build and document robotics software across perception, communication and embedded control. Currently learning ROS 2 Jazzy, Gazebo simulation and perception-to-control integration on the path toward embodied AI.
 
-**Current focus:** ROS 2 Jazzy · computer vision · Gazebo simulation learning · perception-to-control integration
-
-[LinkedIn](https://www.linkedin.com/in/rahul-chaudhari-06ba06373/) &nbsp;·&nbsp; [Email](mailto:Relvixx89@gmail.com)
-
----
+[LinkedIn](https://www.linkedin.com/in/rahul-chaudhari-06ba06373/) · [Email](mailto:Relvixx89@gmail.com) · [Static header](assets/redline-v3/hero.png)
 
 ## Selected robotics projects
 
-### OTTO — Vision Gesture Control
+<a href="https://github.com/Relvixx/Autonomous-Vision-Based-Target-Tracking-Robot">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/redline-v3/target-tracking-light.gif">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/redline-v3/target-tracking.gif">
+  <img alt="Visual Target Tracking — ROS 2 Jazzy, OpenCV, custom interfaces; M2 four detector checks passed" src="assets/redline-v3/target-tracking.gif">
+</picture>
+</a>
 
-<img align="right" src="assets/portfolio/otto-prototype.jpg" width="36%" alt="Actual OTTO biped robot photographed during earlier prototype development.">
+[Repository](https://github.com/Relvixx/Autonomous-Vision-Based-Target-Tracking-Robot) · [Static project diagram](assets/redline-v3/target-tracking.png)
 
-A gesture-driven biped robot prototype that connects camera perception to an ESP32 motion interface. MediaPipe detects hand landmarks; a temporal gesture gate and acknowledged serial protocol coordinate commands.
+<a href="https://github.com/Relvixx/OTTO-Vision-Gesture-Control">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/redline-v3/otto-control-light.gif">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/redline-v3/otto-control.gif">
+  <img alt="OTTO Gesture Control — MediaPipe, OpenCV and ESP32; host and firmware-mock checks" src="assets/redline-v3/otto-control.gif">
+</picture>
+</a>
 
-**Stack:** Python · OpenCV · MediaPipe · ESP32 · C++
+[Repository](https://github.com/Relvixx/OTTO-Vision-Gesture-Control) · [Static project diagram](assets/redline-v3/otto-control.png)
 
-**Evidence:** 24 Python host tests and 5 C++ firmware-mock scenarios passed. Packaged firmware build and powered hardware retest are pending.
+## Engineering toolkit
 
-[View project →](https://github.com/Relvixx/OTTO-Vision-Gesture-Control) · [Demonstrations](https://github.com/Relvixx/OTTO-Vision-Gesture-Control#demonstrations)
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/redline-v3/stack-light.png">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/redline-v3/stack.png">
+  <img alt="Engineering stack — ROS 2, OpenCV, Python, C++, ESP32 and Gazebo" src="assets/redline-v3/stack.png">
+</picture>
 
-<br clear="right">
+- [ROS 2 Learning Lab](https://github.com/Relvixx/ROS2-Learning) — nodes, topics, services, actions and launch.
+- [Computer Vision Lab](https://github.com/Relvixx/Learning_OpenCV) — OpenCV and image processing.
+- [Arduino Vault](https://github.com/Relvixx/Arduino-Vault) — embedded systems exercises.
+- [Motion Detector](https://github.com/Relvixx/Motion_Detector_Security_Camera) — background subtraction and event-state logic.
 
----
+## Engineering telemetry
 
-### Autonomous Vision-Based Target Tracking
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/redline-v3/telemetry-light.gif">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/redline-v3/telemetry.gif">
+  <img alt="Daily public repository metadata snapshot; not real-time robot hardware telemetry" src="assets/redline-v3/telemetry.gif">
+</picture>
 
-<img align="right" src="assets/portfolio/target-tracking-evidence.jpg" width="36%" alt="Recorded M2 OpenCV output showing the detected green target, bounding box and centroid on a controlled AI-generated image fixture.">
+[Static telemetry](assets/redline-v3/telemetry.png)
 
-A staged robotics software project combining a ROS 2 communication prototype and a standalone OpenCV target detector. The perception experiment uses HSV segmentation, contour filtering and centroid estimation.
+## Public activity
 
-**Stack:** ROS 2 Jazzy · Python · OpenCV · custom ROS interfaces
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/redline-v3/activity-light.gif">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/redline-v3/activity.gif">
+  <img alt="Animated 30-day public GitHub event scanner, excluding the profile repository" src="assets/redline-v3/activity.gif">
+</picture>
 
-**Evidence:** Two ROS 2 packages built successfully; 4/4 controlled-image detector checks passed. Live integration and closed-loop simulation remain future milestones.
+<sub>Daily public-event API snapshot (UTC), limited to available events, not the native contribution total. Profile-repository automation is excluded. [Static activity chart](assets/redline-v3/activity.png).</sub>
 
-[View project →](https://github.com/Relvixx/Autonomous-Vision-Based-Target-Tracking-Robot) · [Perception experiment](https://github.com/Relvixx/Autonomous-Vision-Based-Target-Tracking-Robot#m2-perception-pipeline)
+Also exploring engineering-oriented web development: [Eco-Ops Command Center](https://github.com/Relvixx/Eco-Ops-Command-Center).
 
-<br clear="right">
-
----
-
-## Engineering foundations
-
-| Area | Work |
-| :--- | :--- |
-| Robotics middleware | [ROS 2 Learning Lab](https://github.com/Relvixx/ROS2-Learning) — nodes, topics, services, custom actions and parameters; 213 engineering notes. |
-| Visual perception | [Computer Vision Learning Lab](https://github.com/Relvixx/Learning_OpenCV) — image processing, HSV segmentation and landmark tracking. |
-| Event-driven vision | [Motion Detector](https://github.com/Relvixx/Motion_Detector_Security_Camera) — background subtraction, motion-event state logic and structured logs. |
-| Embedded systems | [Arduino Vault](https://github.com/Relvixx/Arduino-Vault) — 76 notes and 12 progressive project exercises. |
-
-## Tools & direction
-
-**Robotics:** ROS 2, Gazebo (learning), Arduino, ESP32  
-**Perception & programming:** Python, OpenCV, MediaPipe, C++, NumPy  
-**Engineering workflow:** Linux, Git, automated tests, reproducible project documentation
-
-[Robotics AI learning path](https://github.com/Relvixx/Robotics-AI-Path-2026) — my progression toward autonomous systems and embodied intelligence.
-
-I also build engineering-oriented web interfaces when useful, including [Eco-Ops Command Center](https://github.com/Relvixx/Eco-Ops-Command-Center) (React, TypeScript).
-
----
-
-Open to robotics software, computer vision and research internship opportunities.
-
-<sub>Project visuals show an earlier OTTO prototype and a controlled target-detection experiment. The header is a conceptual illustration.</sub>
+Open to robotics software, computer vision and research internships.

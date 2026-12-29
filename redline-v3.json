@@ -1,0 +1,16 @@
+{
+  "username": "Relvixx",
+  "portrait": {
+    "source": "github-avatar"
+  },
+  "projects": [
+    {
+      "name": "Autonomous-Vision-Based-Target-Tracking-Robot",
+      "label": "Visual target tracking"
+    },
+    {
+      "name": "OTTO-Vision-Gesture-Control",
+      "label": "OTTO gesture control"
+    }
+  ]
+}
